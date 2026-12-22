@@ -405,6 +405,10 @@ audio {
   border-bottom: 1px solid #e2e8f0;
 }
 
+.screenshot-img--poster {
+  object-fit: contain;
+}
+
 .screenshot-caption {
   padding: 1.5rem;
 }
@@ -808,6 +812,14 @@ main { flex: 1 0 auto; }
 .production {
   max-width: 900px;
   margin: 0 auto;
+}
+
+.production-poster {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 0 1.5rem;
+  border-radius: 0.5rem;
 }
 
 .production-meta {
